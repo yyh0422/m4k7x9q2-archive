@@ -1,18 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
 <channel>
-<title>读书漫录（私人听书）</title>
+<title>阅读天地·听书</title>
 <link>https://yyh0422.github.io/</link>
 <language>zh-cn</language>
-<description>孙犁《读书漫录》私人听书，仅供个人收听。</description>
-<itunes:author>孙犁</itunes:author>
+<description>一愿识尽世间好人，二愿读尽世间好书，三愿看尽世间好山水。尽则安能？但身到处，莫放过耳。</description>
+<itunes:author>老杨</itunes:author>
+<itunes:image href="https://raw.githubusercontent.com/yyh0422/m4k7x9q2-archive/main/cover.jpg"/>
 <item>
-<title>装书小记</title>
-<description>《读书漫录》试听章节</description>
-<pubDate>Mon, 28 Dec 2026 09:15:00 +0800</pubDate>
-<enclosure url="https://raw.githubusercontent.com/yyh0422/m4k7x9q2-archive/main/ep01-zhuangshu.mp3" length="6779492" type="audio/mpeg"/>
-<guid isPermaLink="false">dushumanlu-ep01</guid>
-<itunes:duration>422</itunes:duration>
+<title>《读书漫录》全本</title>
+<description>孙犁《读书漫录》全本，共62篇，含章节标记。</description>
+<pubDate>Mon, 28 Dec 2026 10:30:00 +0800</pubDate>
+<enclosure url="https://github.com/yyh0422/m4k7x9q2-archive/releases/download/audio/dushumanlu-full.mp3" length="99650757" type="audio/mpeg"/>
+<guid isPermaLink="false">dushumanlu-full-20261228</guid>
+<itunes:duration>33217</itunes:duration>
+<podcast:chapters url="https://raw.githubusercontent.com/yyh0422/m4k7x9q2-archive/main/chapters.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
