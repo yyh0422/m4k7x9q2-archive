@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>读书漫录（私人听书）</title>
+<link>https://yyh0422.github.io/</link>
+<language>zh-cn</language>
+<description>孙犁《读书漫录》私人听书，仅供个人收听。</description>
+<itunes:author>孙犁</itunes:author>
+<item>
+<title>装书小记</title>
+<description>《读书漫录》试听章节</description>
+<pubDate>Mon, 28 Dec 2026 09:15:00 +0800</pubDate>
+<enclosure url="https://raw.githubusercontent.com/yyh0422/m4k7x9q2-archive/main/ep01-zhuangshu.mp3" length="6779492" type="audio/mpeg"/>
+<guid isPermaLink="false">dushumanlu-ep01</guid>
+<itunes:duration>422</itunes:duration>
+</item>
+</channel>
+</rss>
