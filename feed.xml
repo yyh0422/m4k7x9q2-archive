@@ -8,6 +8,24 @@
 <itunes:author>老杨</itunes:author>
 <itunes:image href="https://raw.githubusercontent.com/yyh0422/m4k7x9q2-archive/main/cover.jpg"/>
 <item>
+<title>《美国反对美国》（上）序至五、交织的政治力量</title>
+<description>王沪宁《美国反对美国》（1991年）上集，序至五、交织的政治力量，共41节，约7小时26分55秒，含章节标记。</description>
+<pubDate>Thu, 31 Dec 2026 14:00:00 +0800</pubDate>
+<enclosure url="https://github.com/yyh0422/m4k7x9q2-archive/releases/download/audio/meiguo-fandui-meiguo-part1.mp3" length="80445909" type="audio/mpeg"/>
+<guid isPermaLink="false">meiguo-fandui-meiguo-part1-20261231</guid>
+<itunes:duration>26815</itunes:duration>
+<podcast:chapters url="https://raw.githubusercontent.com/yyh0422/m4k7x9q2-archive/main/chapters-meiguo-part1.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>《美国反对美国》（下）六、不完全竞选至十一、危机的潜流</title>
+<description>王沪宁《美国反对美国》（1991年）下集，六、不完全竞选至十一、危机的潜流，共45节，约7小时42分49秒，含章节标记。</description>
+<pubDate>Thu, 31 Dec 2026 14:01:00 +0800</pubDate>
+<enclosure url="https://github.com/yyh0422/m4k7x9q2-archive/releases/download/audio/meiguo-fandui-meiguo-part2.mp3" length="83308773" type="audio/mpeg"/>
+<guid isPermaLink="false">meiguo-fandui-meiguo-part2-20261231</guid>
+<itunes:duration>27769</itunes:duration>
+<podcast:chapters url="https://raw.githubusercontent.com/yyh0422/m4k7x9q2-archive/main/chapters-meiguo-part2.json" type="application/json+chapters"/>
+</item>
+<item>
 <title>《读书漫录》全本</title>
 <description>孙犁《读书漫录》全本，共62篇，含章节标记。</description>
 <pubDate>Mon, 28 Dec 2026 10:30:00 +0800</pubDate>
