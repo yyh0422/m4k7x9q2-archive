@@ -4,9 +4,20 @@
 <title>阅读天地·听书</title>
 <link>https://yyh0422.github.io/</link>
 <language>zh-cn</language>
+<itunes:block>Yes</itunes:block>
 <description>一愿识尽世间好人，二愿读尽世间好书，三愿看尽世间好山水。尽则安能？但身到处，莫放过耳。</description>
 <itunes:author>老杨</itunes:author>
 <itunes:image href="https://raw.githubusercontent.com/yyh0422/m4k7x9q2-archive/main/cover.jpg"/>
+<item>
+<title>《你以为你以为的就是你以为的吗？》</title>
+<description>朱利安·巴吉尼、杰里米·斯唐鲁姆著，共178篇，含章节标记。</description>
+<pubDate>Fri, 01 Jan 2027 10:29:46 +0800</pubDate>
+<itunes:image href="https://raw.githubusercontent.com/yyh0422/m4k7x9q2-archive/main/cover.jpg"/>
+<enclosure url="https://github.com/yyh0422/m4k7x9q2-archive/releases/download/audio/think-25d0833cb649.mp3" length="50081463" type="audio/mpeg"/>
+<guid isPermaLink="false">095f2126-d2a1-5e37-8b1a-f18bde32f94a</guid>
+<itunes:duration>16639</itunes:duration>
+<podcast:chapters url="https://raw.githubusercontent.com/yyh0422/m4k7x9q2-archive/main/chapters-think-25d0833cb649.json" type="application/json+chapters"/>
+</item>
 <item>
 <title>《美国反对美国》（上）序至五、交织的政治力量</title>
 <description>王沪宁《美国反对美国》（1991年）上集，序至五、交织的政治力量，共41节，约7小时26分55秒，含章节标记。</description>
